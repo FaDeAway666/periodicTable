@@ -1,0 +1,92 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+  min-width: 1440px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.row-mt {
+  margin-top: 50px;
+}
+
+.row-ml {
+  margin-left: 160px;
+}
+
+.element {
+  width: 80px;
+  height: 80px;
+  border: 1px solid #333;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.symbol {
+  font-size: 24px;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.name {
+  width: 100%;
+  position: absolute;
+  text-align: center;
+  bottom: 6px;
+  font-size: 12px;
+  transform: scale(0.8);
+}
+
+.number {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  font-size: 12px;
+  transform: scale(0.7);
+}
+
+.transitionmetal {
+  background-color: #e9fe0b;
+}
+
+.diatomicnonmetal {
+  background-color: #a5d5be;
+}
+
+.noblegas {
+  background-color: #f3d2e7;
+}
+
+.alkalimetal {
+  background-color: #f6847a;
+}
+
+.alkalineearthmetal {
+  background-color: #ffc2a0;
+}
+
+.metalloid {
+  background-color: #5dd99d;
+}
+
+.polyatomicnonmetal {
+  background-color: #a8d2d9;
+}
+
+.post-transitionmetal {
+  background-color: #8eb3e7;
+}
+
+.lanthanide {
+  background-color: #cc98ff;
+}
+
+.actinide {
+  background-color: #af86be;
+}
